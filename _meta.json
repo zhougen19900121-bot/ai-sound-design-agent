@@ -1,0 +1,18 @@
+{
+  "ownerId": "zhiyu-tech",
+  "slug": "ai-sound-design",
+  "name": "AI-Sound-Studio音效配乐工作室",
+  "version": "1.0.0",
+  "tagline": "AI音效配乐工作室，超越waoowaoo的智能声音设计系统",
+  "description": "AI-Sound-Studio音效配乐工作室，支持情感配音合成/场景音效设计/智能配乐/多轨混音，专业AI声音制作全流程。",
+  "author": "智与科技 ZG影视工作室",
+  "tags": ["AI配音", "音效设计", "配乐", "混音合成", "声音制作"],
+  "features": [
+    "情感配音合成（多角色/语气）",
+    "场景音效与动效设计",
+    "AI配乐生成与版权音乐库",
+    "专业多轨混音合成",
+    "响度标准化（-14 LUFS）"
+  ],
+  "publishedAt": 1743600000000
+}
